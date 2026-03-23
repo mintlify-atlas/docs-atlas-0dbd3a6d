@@ -1,0 +1,58 @@
+{
+  "projectType": "saas",
+  "projectName": "SJSU Purity Test",
+  "projectDescription": "An interactive web-based purity test for San Jose State University students to track and share their campus experiences.",
+  "theme": "almond",
+  "primaryColor": "#6c6c6c",
+  "lightColor": "#0c0c0c",
+  "darkColor": "#b3b3b3",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Overview",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": ["introduction", "quickstart"]
+          },
+          {
+            "group": "How It Works",
+            "pages": ["how-it-works/scoring", "how-it-works/questions"]
+          }
+        ]
+      },
+      {
+        "tab": "Technical Reference",
+        "groups": [
+          {
+            "group": "Architecture",
+            "pages": ["reference/architecture", "reference/database"]
+          },
+          {
+            "group": "API",
+            "pages": ["reference/api-submit", "reference/api-stats"]
+          },
+          {
+            "group": "Deployment",
+            "pages": ["reference/deployment", "reference/environment-variables"]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "100-question SJSU campus experience purity test",
+    "Automatic score calculation (higher score = more 'pure')",
+    "MongoDB-backed result persistence",
+    "Community statistics dashboard showing aggregate answer data",
+    "Social sharing of results",
+    "Built with Next.js 15 App Router and Tailwind CSS"
+  ],
+  "publicApiSurface": [
+    "POST /api/submit — Submit test answers and score to MongoDB",
+    "GET /api/stats — Retrieve aggregate statistics: totalTests, averageScore, per-question percentages",
+    "GET / — Main test page with 100 checkbox questions",
+    "GET /results?score=<n> — Results page displaying calculated purity score",
+    "GET /stats — Community statistics page"
+  ]
+}
